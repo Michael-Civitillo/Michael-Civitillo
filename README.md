@@ -8,9 +8,11 @@ Open source has carried me through my whole career. Giving back is my favorite p
 
 ## 🚀 What I build
 
-- **[trimlight-edge-ha](https://github.com/Michael-Civitillo/trimlight-edge-ha)** — Home Assistant integration for Trimlight lighting.
 - **[fondor](https://github.com/Michael-Civitillo/fondor)** — A super toolbox for Google Workspace sysadmins.
+- **[aurora](https://github.com/Michael-Civitillo/aurora)** - Colorful iPad family hub for Orlando theme park fans
+- **[trimlight-edge-ha](https://github.com/Michael-Civitillo/trimlight-edge-ha)** — Home Assistant integration for Trimlight lighting.
 - **[intune-rbac-designer](https://github.com/Michael-Civitillo/intune-rbac-designer)** — Design custom Intune RBAC roles.
+
 
 ## 🤝 I also often contribute to
 
