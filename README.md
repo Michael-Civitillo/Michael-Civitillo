@@ -4,7 +4,7 @@ IT Systems Engineering Manager. I love building tooling I wish existed for the s
 
 ## ✨ Why
 
-Open source has carried me through my whole career. Giving back is my favorite part — building things, fixing things, and helping where I can.
+Open source carried my career, so I love giving back by building, fixing, and helping wherever I can.
 
 ## 🚀 What I build
 
@@ -23,7 +23,7 @@ Open source has carried me through my whole career. Giving back is my favorite p
 
 ## 🏡 Outside of work
 
-Home automation is the big one — I'm always tinkering in Home Assistant. Theme parks, photography, and videography round it out!
+Always tinkering in Home Assistant, or out at theme parks with my kids and a camera.
 
 [civitillo.co](https://civitillo.co) · [LinkedIn](https://linkedin.com/in/mcivitillo)
 
