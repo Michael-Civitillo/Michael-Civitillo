@@ -1,22 +1,28 @@
 # Hey, I'm Michael 👋
 
-IT systems engineering manager by day, tinkerer by night, dad around the clock. I build tooling I wish existed for the platforms and apps my teams and I live in — Google Workspace, Microsoft Intune, Okta, Slack.
+IT Systems Engineering Manager. I love building tooling I wish existed for the systems and apps I live in, like Okta, Google Workspace, Microsoft Intune, Slack, and more.
 
 ## ✨ Why
 
-Open source has carried me through my whole career. Returning the favor is my favorite part of the job — building things, fixing things, and helping where I can.
+Open source has carried me through my whole career. Giving back is my favorite part — building things, fixing things, and helping where I can.
 
 ## 🚀 What I build
 
-- **[trimlight-edge-ha](https://github.com/Michael-Civitillo/trimlight-edge-ha)** — Home Assistant integration for Trimlight Edge lighting.
-- **[google-workspace-ai-toolbox](https://github.com/Michael-Civitillo/google-workspace-ai-toolbox)** — AI-assisted toolbox for tedious Google Workspace admin work.
-- **[intune-rbac-designer](https://github.com/Michael-Civitillo/intune-rbac-designer)** — Design custom Intune RBAC roles without forty clicks.
+- **[trimlight-edge-ha](https://github.com/Michael-Civitillo/trimlight-edge-ha)** — Home Assistant integration for Trimlight lighting.
+- **[fondor](https://github.com/Michael-Civitillo/fondor)** — A super toolbox for Google Workspace sysadmins.
+- **[intune-rbac-designer](https://github.com/Michael-Civitillo/intune-rbac-designer)** — Design custom Intune RBAC roles.
 
-Also contributing to [Home Assistant](https://github.com/home-assistant), [Okta's AI MCP Server](https://github.com/okta/okta-mcp-server), [Pixar's OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD), and [Disney's Munki](https://github.com/munki/munki).
+## 🤝 I also often contribute to
+
+- **[Home Assistant](https://github.com/home-assistant)**
+- **[Disney's Munki](https://github.com/munki/munki)**
+- **[Pixar's OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD)**
+- **[Okta's MCP Server](https://github.com/okta/okta-mcp-server)**
+- **[Microsoft's Visual Studio Code](https://github.com/microsoft/vscode)**
 
 ## 🏡 Outside of work
 
-Home automation is the big one: if it has a chip in it, I've probably tried to get it into Home Assistant. Theme parks, photography, and videography are the others!
+Home automation is the big one — I'm always tinkering in Home Assistant. Theme parks, photography, and videography round it out!
 
 [civitillo.co](https://civitillo.co) · [LinkedIn](https://linkedin.com/in/mcivitillo)
 
