@@ -14,11 +14,11 @@ Open source has carried me through my whole career. Giving back is my favorite p
 
 ## 🤝 I also often contribute to
 
-- **[Home Assistant](https://github.com/home-assistant)**
-- **[Disney's Munki](https://github.com/munki/munki)**
-- **[Pixar's OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD)**
-- **[Okta's MCP Server](https://github.com/okta/okta-mcp-server)**
-- **[Microsoft's Visual Studio Code](https://github.com/microsoft/vscode)**
+- **[Home Assistant](https://github.com/home-assistant)** — Open-source home automation platform.
+- **[Disney's Munki](https://github.com/munki/munki)** — Software deployment and management for macOS enterprises.
+- **[Pixar's OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD)** — Famework for building and exchanging 3D scenes.
+- **[Okta's MCP Server](https://github.com/okta/okta-mcp-server)** — Lets AI assistants manage Okta through the Model Context Protocol.
+- **[Microsoft's Visual Studio Code](https://github.com/microsoft/vscode)** — Open-source code editor.
 
 ## 🏡 Outside of work
 
